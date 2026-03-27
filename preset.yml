@@ -1,0 +1,76 @@
+schema_version: "1.0"
+
+preset:
+  id: "ai-delivery-harness"
+  name: "AI Delivery Harness"
+  version: "1.0.0"
+  description: "Embed staged artifacts, narrow interfaces, test contracts, and acceptance gates into Spec Kit's core workflow."
+  author: "OpenAI Codex"
+  repository: "https://github.com/ak5695/spec-kit-preset-ai-delivery-harness"
+  license: "MIT"
+
+requires:
+  speckit_version: ">=0.1.0"
+
+provides:
+  templates:
+    - type: "template"
+      name: "constitution-template"
+      file: "templates/constitution-template.md"
+      description: "AI delivery constitution with narrow-interface and harness-first principles"
+      replaces: "constitution-template"
+
+    - type: "template"
+      name: "spec-template"
+      file: "templates/spec-template.md"
+      description: "Feature specification template with request, alignment, test contract, and acceptance gates"
+      replaces: "spec-template"
+
+    - type: "template"
+      name: "plan-template"
+      file: "templates/plan-template.md"
+      description: "Implementation plan template with option analysis, design, and validation evidence"
+      replaces: "plan-template"
+
+    - type: "template"
+      name: "tasks-template"
+      file: "templates/tasks-template.md"
+      description: "Task template with requirement traceability, DoD, and acceptance mapping"
+      replaces: "tasks-template"
+
+    - type: "command"
+      name: "speckit.constitution"
+      file: "commands/speckit.constitution.md"
+      description: "Constitution workflow aligned to AI delivery guardrails"
+      replaces: "speckit.constitution"
+
+    - type: "command"
+      name: "speckit.specify"
+      file: "commands/speckit.specify.md"
+      description: "Specification workflow that turns intent into gated delivery artifacts"
+      replaces: "speckit.specify"
+
+    - type: "command"
+      name: "speckit.plan"
+      file: "commands/speckit.plan.md"
+      description: "Planning workflow with option analysis, design, test plan, and context packs"
+      replaces: "speckit.plan"
+
+    - type: "command"
+      name: "speckit.tasks"
+      file: "commands/speckit.tasks.md"
+      description: "Task generation workflow with traceability to requirements, tests, and acceptance"
+      replaces: "speckit.tasks"
+
+    - type: "command"
+      name: "speckit.implement"
+      file: "commands/speckit.implement.md"
+      description: "Implementation workflow that executes from approved tasks, context packs, and acceptance evidence"
+      replaces: "speckit.implement"
+
+tags:
+  - "ai-delivery"
+  - "preset"
+  - "spec-driven"
+  - "quality-gates"
+  - "harness"
